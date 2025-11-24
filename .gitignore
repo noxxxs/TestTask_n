@@ -1,0 +1,87 @@
+# ========== Core Unity ==========
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+Recordings/
+sysinfo.txt
+*.log
+
+# ========== Addressables ==========
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# ========== Build Artifacts ==========
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+*.zip
+*.rar
+*.7z
+*.app
+
+# ========== IDE & System ==========
+.vs/
+.vscode/
+.idea/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ========== Burst / DOTS Native Files ==========
+*.dll
+*.mdb
+*.pdb
+*.db
+[Bb]ee/
+**/lib_burst_generated*
+
+# ========== Firebase Native Binaries (heavy, auto-generated) ==========
+/[Aa]ssets/Firebase/Plugins/**/FirebaseCppApp-*.so
+/[Aa]ssets/Firebase/Plugins/**/FirebaseCppApp-*.bundle
+/[Aa]ssets/Firebase/Plugins/**/FirebaseCppAnalytics-*.so
+/[Aa]ssets/Firebase/Plugins/**/FirebaseCppAuth-*.so
+/[Aa]ssets/Firebase/Plugins/**/FirebaseCppDatabase-*.so
+/[Aa]ssets/Firebase/Plugins/**/FirebaseCppMessaging-*.so
+/[Aa]ssets/Firebase/Plugins/**/FirebaseCppStorage-*.so
+
+# ========== Android / Gradle Builds ==========
+*/build/
+*/gradle/
+*.keystore
+*.jks
+*.so
+*il2cppOutput*
+*/native-lib/*
+*/armeabi-v7a/*
+*/arm64-v8a/*
+
+# ========== JetBrains Rider Plugin ==========
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# ========== Optional Unity Cache ==========
+/[Aa]ssets/StreamingAssets/UnityServices/
+
+# ========== Ignore Lighting Data (optional) ==========
+Assets/Scenes/*/LightingData.asset
+
